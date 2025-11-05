@@ -1,12 +1,3 @@
---[[	
-
-	|	NEVERLOSE	UI	|
-	Fuck Synapse X
-		THIS UI MAKE BY CAT_SUS		
-		original Neverlose
-		
-]]
-
 local LocalPlayer = game:GetService('Players').LocalPlayer;
 local Mouse = LocalPlayer:GetMouse();
 local InputService = game:GetService('UserInputService');
@@ -69,23 +60,87 @@ local function GetImageData(name: string, image: ImageLabel)
 	local sheet = "rbxassetid://3926305904"
 
 	local icons = {
-		["ads"] = {offset = Vector2.new(205,565), size = Vector2.new(35,35)},
-		["list"] = {offset = Vector2.new(485,205), size = Vector2.new(35,35)},
-		["folder"] = {offset = Vector2.new(805,45), size = Vector2.new(35,35)},
-		["earth"] = {offset = Vector2.new(604,324), size = Vector2.new(35,35)},
-		["locked"] = {offset = Vector2.new(524,644), size = Vector2.new(35,35)},
+		["add"] = {offset = Vector2.new(965,285), size = Vector2.new(35,35)},
+		["remove"] = {offset = Vector2.new(525,485), size = Vector2.new(35,35)},
+		["edit"] = {offset = Vector2.new(565,285), size = Vector2.new(35,35)},
+		["delete"] = {offset = Vector2.new(845,565), size = Vector2.new(35,35)},
+		["save"] = {offset = Vector2.new(925,245), size = Vector2.new(35,35)},
+		["upload"] = {offset = Vector2.new(925,125), size = Vector2.new(35,35)},
+		["download"] = {offset = Vector2.new(565,445), size = Vector2.new(35,35)},
+		["share"] = {offset = Vector2.new(605,605), size = Vector2.new(35,35)},
+
 		["home"] = {offset = Vector2.new(964,205), size = Vector2.new(35,35)},
+		["back"] = {offset = Vector2.new(245,445), size = Vector2.new(35,35)},
+		["next"] = {offset = Vector2.new(885,445), size = Vector2.new(35,35)},
+		["forward"] = {offset = Vector2.new(885,445), size = Vector2.new(35,35)},
+		["menu"] = {offset = Vector2.new(885,245), size = Vector2.new(35,35)},
+		["more"] = {offset = Vector2.new(885,205), size = Vector2.new(35,35)},
+		["list"] = {offset = Vector2.new(485,205), size = Vector2.new(35,35)},
+		["grid"] = {offset = Vector2.new(285,325), size = Vector2.new(35,35)},
+		["search"] = {offset = Vector2.new(485,285), size = Vector2.new(35,35)},
+		["filter"] = {offset = Vector2.new(485,165), size = Vector2.new(35,35)},
+		["folder"] = {offset = Vector2.new(805,45), size = Vector2.new(35,35)},
+		["files"] = {offset = Vector2.new(885,45), size = Vector2.new(35,35)},
 
 		["settings"] = {offset = Vector2.new(685,165), size = Vector2.new(35,35)},
-		["warning"]  = {offset = Vector2.new(405,485), size = Vector2.new(35,35)},
-		["trash"]    = {offset = Vector2.new(845,565), size = Vector2.new(35,35)},
-		["check"]    = {offset = Vector2.new(285,245), size = Vector2.new(35,35)},
-		["play"]     = {offset = Vector2.new(364,165), size = Vector2.new(35,35)},
+		["lock"] = {offset = Vector2.new(524,644), size = Vector2.new(35,35)},
+		["unlock"] = {offset = Vector2.new(924,684), size = Vector2.new(35,35)},
+		["key"] = {offset = Vector2.new(365,565), size = Vector2.new(35,35)},
+		["power"] = {offset = Vector2.new(805,125), size = Vector2.new(35,35)},
+		["refresh"] = {offset = Vector2.new(445,245), size = Vector2.new(35,35)},
+		["reload"] = {offset = Vector2.new(445,245), size = Vector2.new(35,35)},
+
+		["check"] = {offset = Vector2.new(285,245), size = Vector2.new(35,35)},
+		["close"] = {offset = Vector2.new(245,245), size = Vector2.new(35,35)},
+		["warning"] = {offset = Vector2.new(405,485), size = Vector2.new(35,35)},
+		["error"] = {offset = Vector2.new(405,485), size = Vector2.new(35,35)},
+		["info"] = {offset = Vector2.new(845,205), size = Vector2.new(35,35)},
+		["help"] = {offset = Vector2.new(885,285), size = Vector2.new(35,35)},
+		["alert"] = {offset = Vector2.new(445,485), size = Vector2.new(35,35)},
+		["success"] = {offset = Vector2.new(285,245), size = Vector2.new(35,35)},
+
+		["user"] = {offset = Vector2.new(325,165), size = Vector2.new(35,35)},
+		["group"] = {offset = Vector2.new(325,205), size = Vector2.new(35,35)},
+		["friend"] = {offset = Vector2.new(285,165), size = Vector2.new(35,35)},
+		["message"] = {offset = Vector2.new(605,125), size = Vector2.new(35,35)},
+		["chat"] = {offset = Vector2.new(605,125), size = Vector2.new(35,35)},
+		["comment"] = {offset = Vector2.new(805,165), size = Vector2.new(35,35)},
+		["star"] = {offset = Vector2.new(685,205), size = Vector2.new(35,35)},
+		["heart"] = {offset = Vector2.new(405,125), size = Vector2.new(35,35)},
+		["like"] = {offset = Vector2.new(405,125), size = Vector2.new(35,35)},
+		["dislike"] = {offset = Vector2.new(445,125), size = Vector2.new(35,35)},
+
+		["earth"] = {offset = Vector2.new(604,324), size = Vector2.new(35,35)},
+		["wifi"] = {offset = Vector2.new(525,405), size = Vector2.new(35,35)},
+		["cloud"] = {offset = Vector2.new(805,85), size = Vector2.new(35,35)},
+		["link"] = {offset = Vector2.new(445,565), size = Vector2.new(35,35)},
+		["location"] = {offset = Vector2.new(445,405), size = Vector2.new(35,35)},
+		["map"] = {offset = Vector2.new(965,85), size = Vector2.new(35,35)},
+
+		["play"] = {offset = Vector2.new(364,165), size = Vector2.new(35,35)},
+		["pause"] = {offset = Vector2.new(404,165), size = Vector2.new(35,35)},
+		["stop"] = {offset = Vector2.new(445,165), size = Vector2.new(35,35)},
+		["rewind"] = {offset = Vector2.new(325,325), size = Vector2.new(35,35)},
+		["fastforward"] = {offset = Vector2.new(365,325), size = Vector2.new(35,35)},
+		["volume"] = {offset = Vector2.new(965,445), size = Vector2.new(35,35)},
+		["mute"] = {offset = Vector2.new(965,485), size = Vector2.new(35,35)},
+
+		["calendar"] = {offset = Vector2.new(245,325), size = Vector2.new(35,35)},
+		["camera"] = {offset = Vector2.new(245,365), size = Vector2.new(35,35)},
+		["image"] = {offset = Vector2.new(285,365), size = Vector2.new(35,35)},
+		["music"] = {offset = Vector2.new(325,365), size = Vector2.new(35,35)},
+		["bell"] = {offset = Vector2.new(445,365), size = Vector2.new(35,35)},
+		["clock"] = {offset = Vector2.new(445,325), size = Vector2.new(35,35)},
+		["gift"] = {offset = Vector2.new(605,445), size = Vector2.new(35,35)},
+		["tag"] = {offset = Vector2.new(565,485), size = Vector2.new(35,35)},
+		["cart"] = {offset = Vector2.new(285,485), size = Vector2.new(35,35)},
+		["store"] = {offset = Vector2.new(325,485), size = Vector2.new(35,35)},
 	}
 
 	local externals = {
 		["mouse"] = "rbxassetid://3515393063",
-		["user"]  = "rbxassetid://10494577250",
+		["roblox"] = "rbxassetid://7072718362",
+		["crown"] = "rbxassetid://6031075938",
 	}
 
 	if icons[name] then
@@ -116,44 +171,151 @@ local NEVERLOSE = {
 	_Name="NEVERLOSE"
 }
 
-print(NEVERLOSE._Name..":",NEVERLOSE._Version..':',[[Inspired By: https://neverlose.cc/]],": UI BY 3345-C-A-T-S-U-S","__ui")
-
 function NEVERLOSE:Theme(name)
 	name = tostring(name or "original"):lower()
-	if name == "original" then
-		NEVERLOSE.Themes.BlackgroundColor = Color3.fromRGB(1, 17, 33)
-		NEVERLOSE.Themes.BlackColor = Color3.fromRGB(9, 9, 19)
-		NEVERLOSE.Themes.HeaderColor = Color3.fromRGB(7, 7, 17)
-		NEVERLOSE.Themes.TraceColor = Color3.fromRGB(0, 34, 44)
-		NEVERLOSE.Themes.MainColor = Color3.fromRGB(19, 176, 243)
-		NEVERLOSE.Themes.MainColorDrop = Color3.fromRGB(3, 6, 25)
-		NEVERLOSE.Themes.SectionColor = Color3.fromRGB(0, 17, 35)
-		NEVERLOSE.Themes.StrokeColor = Color3.fromRGB(3, 35, 50)
-		NEVERLOSE.Themes.ButtonBlackgroundColor = Color3.fromRGB(2, 5, 22)
-	end
 
-	if name == "nightly" then
-		NEVERLOSE.Themes.BlackgroundColor = Color3.fromRGB(43, 43, 43)
-		NEVERLOSE.Themes.BlackColor = Color3.fromRGB(16, 16, 16)
-		NEVERLOSE.Themes.HeaderColor = Color3.fromRGB(47, 47, 47)
-		NEVERLOSE.Themes.TraceColor = Color3.fromRGB(100, 100, 100)
-		NEVERLOSE.Themes.MainColor = Color3.fromRGB(255, 140, 0)
-		NEVERLOSE.Themes.MainColorDrop = Color3.fromRGB(65, 54, 31)
-		NEVERLOSE.Themes.SectionColor = Color3.fromRGB(26, 26, 26)
-		NEVERLOSE.Themes.StrokeColor = Color3.fromRGB(50, 50, 50)
-		NEVERLOSE.Themes.ButtonBlackgroundColor = Color3.fromRGB(26, 26, 26)
-	end
+	local T = NEVERLOSE.Themes
 
-	if name == "dark" then
-		NEVERLOSE.Themes.BlackgroundColor = Color3.fromRGB(37, 37, 37)
-		NEVERLOSE.Themes.BlackColor = Color3.fromRGB(8, 8, 8)
-		NEVERLOSE.Themes.HeaderColor = Color3.fromRGB(8, 8, 8)
-		NEVERLOSE.Themes.TraceColor = Color3.fromRGB(25, 25, 25)
-		NEVERLOSE.Themes.MainColor = Color3.fromRGB(0, 172, 247)
-		NEVERLOSE.Themes.MainColorDrop = Color3.fromRGB(64, 65, 67)
-		NEVERLOSE.Themes.SectionColor = Color3.fromRGB(13, 13, 13)
-		NEVERLOSE.Themes.StrokeColor = Color3.fromRGB(28, 28, 28)
-		NEVERLOSE.Themes.ButtonBlackgroundColor = Color3.fromRGB(13, 13, 13)
+	local themes = {
+		["original"] = {
+			BlackgroundColor = Color3.fromRGB(1, 17, 33),
+			BlackColor = Color3.fromRGB(9, 9, 19),
+			HeaderColor = Color3.fromRGB(7, 7, 17),
+			TraceColor = Color3.fromRGB(0, 34, 44),
+			MainColor = Color3.fromRGB(19, 176, 243),
+			MainColorDrop = Color3.fromRGB(3, 6, 25),
+			SectionColor = Color3.fromRGB(0, 17, 35),
+			StrokeColor = Color3.fromRGB(3, 35, 50),
+			ButtonBlackgroundColor = Color3.fromRGB(2, 5, 22),
+		},
+
+		["nightly"] = {
+			BlackgroundColor = Color3.fromRGB(43, 43, 43),
+			BlackColor = Color3.fromRGB(16, 16, 16),
+			HeaderColor = Color3.fromRGB(47, 47, 47),
+			TraceColor = Color3.fromRGB(100, 100, 100),
+			MainColor = Color3.fromRGB(255, 140, 0),
+			MainColorDrop = Color3.fromRGB(65, 54, 31),
+			SectionColor = Color3.fromRGB(26, 26, 26),
+			StrokeColor = Color3.fromRGB(50, 50, 50),
+			ButtonBlackgroundColor = Color3.fromRGB(26, 26, 26),
+		},
+
+		["dark"] = {
+			BlackgroundColor = Color3.fromRGB(37, 37, 37),
+			BlackColor = Color3.fromRGB(8, 8, 8),
+			HeaderColor = Color3.fromRGB(8, 8, 8),
+			TraceColor = Color3.fromRGB(25, 25, 25),
+			MainColor = Color3.fromRGB(0, 172, 247),
+			MainColorDrop = Color3.fromRGB(64, 65, 67),
+			SectionColor = Color3.fromRGB(13, 13, 13),
+			StrokeColor = Color3.fromRGB(28, 28, 28),
+			ButtonBlackgroundColor = Color3.fromRGB(13, 13, 13),
+		},
+
+		["darker"] = {
+			BlackgroundColor = Color3.fromRGB(10, 10, 10),
+			BlackColor = Color3.fromRGB(4, 4, 4),
+			HeaderColor = Color3.fromRGB(12, 12, 12),
+			TraceColor = Color3.fromRGB(20, 20, 20),
+			MainColor = Color3.fromRGB(0, 160, 255),
+			MainColorDrop = Color3.fromRGB(10, 10, 15),
+			SectionColor = Color3.fromRGB(8, 8, 8),
+			StrokeColor = Color3.fromRGB(30, 30, 30),
+			ButtonBlackgroundColor = Color3.fromRGB(5, 5, 5),
+		},
+
+		["white"] = {
+			BlackgroundColor = Color3.fromRGB(240, 240, 240),
+			BlackColor = Color3.fromRGB(255, 255, 255),
+			HeaderColor = Color3.fromRGB(220, 220, 220),
+			TraceColor = Color3.fromRGB(200, 200, 200),
+			MainColor = Color3.fromRGB(0, 120, 215),
+			MainColorDrop = Color3.fromRGB(240, 240, 240),
+			SectionColor = Color3.fromRGB(255, 255, 255),
+			StrokeColor = Color3.fromRGB(210, 210, 210),
+			ButtonBlackgroundColor = Color3.fromRGB(235, 235, 235),
+		},
+
+		["rainbow"] = {
+			BlackgroundColor = Color3.fromRGB(10, 10, 10),
+			BlackColor = Color3.fromRGB(15, 15, 15),
+			HeaderColor = Color3.fromRGB(25, 25, 25),
+			TraceColor = Color3.fromRGB(50, 50, 50),
+			MainColor = Color3.fromHSV(tick() % 5 / 5, 1, 1),
+			MainColorDrop = Color3.fromRGB(20, 20, 20),
+			SectionColor = Color3.fromRGB(15, 15, 15),
+			StrokeColor = Color3.fromRGB(60, 60, 60),
+			ButtonBlackgroundColor = Color3.fromRGB(18, 18, 18),
+		},
+
+		["purple"] = {
+			BlackgroundColor = Color3.fromRGB(25, 10, 35),
+			BlackColor = Color3.fromRGB(15, 5, 25),
+			HeaderColor = Color3.fromRGB(30, 15, 45),
+			TraceColor = Color3.fromRGB(55, 25, 75),
+			MainColor = Color3.fromRGB(180, 60, 255),
+			MainColorDrop = Color3.fromRGB(40, 15, 60),
+			SectionColor = Color3.fromRGB(25, 10, 35),
+			StrokeColor = Color3.fromRGB(60, 20, 80),
+			ButtonBlackgroundColor = Color3.fromRGB(20, 8, 30),
+		},
+
+		["aqua"] = {
+			BlackgroundColor = Color3.fromRGB(0, 25, 35),
+			BlackColor = Color3.fromRGB(0, 15, 20),
+			HeaderColor = Color3.fromRGB(0, 30, 40),
+			TraceColor = Color3.fromRGB(0, 60, 80),
+			MainColor = Color3.fromRGB(0, 220, 255),
+			MainColorDrop = Color3.fromRGB(0, 30, 40),
+			SectionColor = Color3.fromRGB(0, 20, 30),
+			StrokeColor = Color3.fromRGB(0, 80, 100),
+			ButtonBlackgroundColor = Color3.fromRGB(0, 15, 25),
+		},
+
+		["crimson"] = {
+			BlackgroundColor = Color3.fromRGB(25, 5, 5),
+			BlackColor = Color3.fromRGB(15, 0, 0),
+			HeaderColor = Color3.fromRGB(30, 0, 0),
+			TraceColor = Color3.fromRGB(60, 0, 0),
+			MainColor = Color3.fromRGB(200, 30, 30),
+			MainColorDrop = Color3.fromRGB(40, 5, 5),
+			SectionColor = Color3.fromRGB(20, 5, 5),
+			StrokeColor = Color3.fromRGB(100, 10, 10),
+			ButtonBlackgroundColor = Color3.fromRGB(25, 8, 8),
+		},
+
+		["forest"] = {
+			BlackgroundColor = Color3.fromRGB(5, 20, 10),
+			BlackColor = Color3.fromRGB(10, 25, 15),
+			HeaderColor = Color3.fromRGB(8, 25, 10),
+			TraceColor = Color3.fromRGB(20, 50, 25),
+			MainColor = Color3.fromRGB(50, 200, 100),
+			MainColorDrop = Color3.fromRGB(15, 40, 20),
+			SectionColor = Color3.fromRGB(10, 30, 15),
+			StrokeColor = Color3.fromRGB(25, 80, 40),
+			ButtonBlackgroundColor = Color3.fromRGB(12, 25, 15),
+		},
+
+		["neon"] = {
+			BlackgroundColor = Color3.fromRGB(0, 0, 0),
+			BlackColor = Color3.fromRGB(10, 10, 10),
+			HeaderColor = Color3.fromRGB(15, 15, 15),
+			TraceColor = Color3.fromRGB(25, 25, 25),
+			MainColor = Color3.fromRGB(255, 0, 255),
+			MainColorDrop = Color3.fromRGB(10, 10, 15),
+			SectionColor = Color3.fromRGB(8, 8, 12),
+			StrokeColor = Color3.fromRGB(60, 0, 255),
+			ButtonBlackgroundColor = Color3.fromRGB(5, 5, 10),
+		},
+	}
+
+	local selected = themes[name]
+	if selected then
+		for k, v in pairs(selected) do
+			T[k] = v
+		end
+	else
 	end
 end
 
@@ -189,7 +351,6 @@ function NEVERLOSE:AddWindow(NameScriptHub,Text,UICustomSize)
 	local headd2text
 	local oldPositionClose
 
-	--Anti Spoofer
 	ScreenGui:GetPropertyChangedSignal('Enabled'):Connect(function()
 		if not ScreenGui.Enabled then
 			ScreenGui.Enabled=true
@@ -209,7 +370,7 @@ function NEVERLOSE:AddWindow(NameScriptHub,Text,UICustomSize)
 			TextLabel.Size = UDim2.new(0.666889787, 0, 0.0627818182, 0)
 			TextLabel.ZIndex = 5
 			TextLabel.Font = Enum.Font.SourceSansBold
-			TextLabel.Text = Text or" "
+			TextLabel.Text = Text or " "
 			TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
 			TextLabel.TextScaled = true
 			TextLabel.TextSize = 14.000
